@@ -1,0 +1,8 @@
+Lib/
+Scripts/
+share/
+pyvenv.cfg
+CACHEDIR.TAG
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
